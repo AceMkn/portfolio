@@ -71,6 +71,14 @@ section h2 {
     gap: 20px;
 }
 
+.navigation a {
+    text-decoration: none;
+}
+
+.navigation a:hover {
+    text-decoration: underline;
+}
+
 .mainpage {
     min-height: 70vh;
     display: flex;
